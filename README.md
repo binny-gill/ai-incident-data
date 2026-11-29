@@ -6,8 +6,8 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.54 / 2026-11-23 | 147 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.49 / 2026-11-23 | 143 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.55 / 2026-11-29 | 149 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.50 / 2026-11-29 | 144 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
 
@@ -51,7 +51,7 @@ Start with one question:
 | Review a workflow's evidence | [Core Checklist 1.3](https://www.deterministicai.org/checklist/#how-should-you-use-this-checklist): ten stable criteria, blank downloads and per-attempt execution evidence |
 | Separate repeatability, support, correctness and completed actions | [Claim-and-evidence form 1.0](https://www.deterministicai.org/checklist/#which-evidence-supports-each-assurance): blank forms and a locally executed comparison example, with source truth and external actions untested |
 
-These are owned reference links, not independent endorsements. Frozen analysis versions do not change when the current release changes. The [Tracker question index](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#which-evidence-do-you-need), [Register index](https://www.deterministicai.org/topics/reliability-register-evidence/#which-evidence-do-you-need) and [26-entry worksheet directory](https://www.deterministicai.org/data/checklist-worksheet-directory-2026-11-23.csv) help find other reviews.
+These are owned reference links, not independent endorsements. Frozen analysis versions do not change when the current release changes. The [Tracker question index](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#which-evidence-do-you-need), [Register index](https://www.deterministicai.org/topics/reliability-register-evidence/#which-evidence-do-you-need) and [26-entry worksheet directory](https://www.deterministicai.org/data/checklist-worksheet-directory-2026-11-29.csv) help find other reviews.
 
 The release table at the top names the dataset versions represented by this README. The dated reviews below retain historical versions and results; they do not redefine the current versions.
 
@@ -210,3 +210,7 @@ The [November 2 source-review audit](https://www.deterministicai.org/topics/reli
 ## Review linked records before combining totals
 
 The November 3 [companion-reference inventory](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#how-are-the-six-current-record-pairs-related) joins frozen Tracker v2.36 and Register v1.27: eleven directional references, six pairs, twelve records. It distinguishes shared episodes, distinct study findings, distinct tasks and overlapping training activity. Its complete offline pack retains all source qualifications and reproducible calculations. The [worked Checklist review](https://www.deterministicai.org/checklist/#how-do-i-review-a-cross-dataset-join) keeps exhaustive event totals and production controls untested. Register v1.28 additions are outside that frozen calculation. These are owned references, not independent endorsements.
+
+### Check a release claim before reusing it
+
+The [November 29 comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-was-added-on-november-29) includes frozen inputs, complete new records and executable checks. Its three additions are publication changes; evidence labels and report dates do not establish three new production failures. Keep the individual source scopes with a citation.
