@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-11-30
+
+Tracker 2.56: 151 records (+2 court-filing records, with admitted/suspected attribution kept separate). Register 1.51: 145 records (+1 controlled tripwire-bypass study). Reopened the ten-record alternating source-review queue; supplemental HoneyBench maintenance retains its November 12 scoring correction. Current field-guide totals regenerated from exports. Added linked November 30 profiles based on frozen November 29 inputs, with full members and reproducible packs. Those profile denominators remain 149 and 144.
+
 ## 2026-11-29
 
 Tracker2.55:149 records (+2). Register1.50:144 records (+1). Court and OPR findings; controlled monitor-collusion study. All290 existing records unchanged. Frozen comparison and release-claim review linked; no population trend claimed.

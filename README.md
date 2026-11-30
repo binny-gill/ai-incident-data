@@ -6,8 +6,8 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.55 / 2026-11-29 | 149 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.50 / 2026-11-29 | 144 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.56 / 2026-11-30 | 151 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.51 / 2026-11-30 | 145 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
 
@@ -214,3 +214,7 @@ The November 3 [companion-reference inventory](https://www.hallucination-free.or
 ### Check a release claim before reusing it
 
 The [November 29 comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-was-added-on-november-29) includes frozen inputs, complete new records and executable checks. Its three additions are publication changes; evidence labels and report dates do not establish three new production failures. Keep the individual source scopes with a citation.
+
+### Choose evidence before quoting a count
+
+The [Tracker profile](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#what-do-the-november-29-releases-contain) separates AI involvement from record type. The [Register profile](https://www.deterministicai.org/topics/reliability-register-evidence/#what-do-the-november-29-releases-contain) separates category from evidence status. Both were calculated November 30 from frozen November 29 releases (Tracker 2.55, 149 records; Register 1.50, 144 records), with complete member downloads and reproducible offline packs. They count curated records, not independent events or population risk. Later releases below or above do not change these pinned denominators.
