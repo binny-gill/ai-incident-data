@@ -1,15 +1,15 @@
 # Hallucination Tracker field guide
 
-Hallucination Tracker v2.56 — 2026-11-30
-151 selected records: 58 confirmed, 54 admitted and 39 suspected AI involvement.
-126 hallucination records; 25 false claims.
+Hallucination Tracker v2.57 — 2026-12-01
+152 selected records: 58 confirmed, 54 admitted and 40 suspected AI involvement.
+127 hallucination records; 25 false claims.
 Canonical page: https://www.hallucination-free.org/tracker/
 License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Credit Hallucination-Free, link the landing page and license, and identify changes.
 License applies to original summaries and compilation, not linked source documents.
 
-Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.56, 2026-11-30. https://www.hallucination-free.org/tracker/ (add access date).
-For a reproducible copy use hallucination-tracker-v2.56.csv or .json.
+Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.57, 2026-12-01. https://www.hallucination-free.org/tracker/ (add access date).
+For a reproducible copy use hallucination-tracker-v2.57.csv or .json.
 
 FORMATS AND ORDER
 UTF-8 CSV: one row per record; id joins to JSON records.
@@ -230,5 +230,3 @@ https://www.deterministicai.org/topics/reliability-register-evidence/#what-chang
 Use the separate claim/evidence form for repeatability, support, correctness and completion:
 https://www.deterministicai.org/checklist/#which-evidence-supports-each-assurance
 The comparison uses earlier releases, not today’s current version.
-
-[November 16 audit and source receipts](https://www.deterministicai.org/topics/reliability-register-evidence/#what-did-the-november-16-source-review-establish): frozen pre-review inputs, not current release counts. [Reusable Checklist review](https://www.deterministicai.org/checklist/#how-do-you-review-an-audit-queue).

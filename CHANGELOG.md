@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-01
+
+Tracker2.57:152 records (+1 Ricketts; AI suspected by legal publisher). Register1.52:146 records (+1 Swiss agency disclosure covering several attacks). Primary findings, editorial inference, dates and later count retained separately. Current guides regenerated. Added frozen November29–30 field comparison reference; historical profiles unchanged.
+
 ## 2026-11-30
 
 Tracker 2.56: 151 records (+2 court-filing records, with admitted/suspected attribution kept separate). Register 1.51: 145 records (+1 controlled tripwire-bypass study). Reopened the ten-record alternating source-review queue; supplemental HoneyBench maintenance retains its November 12 scoring correction. Current field-guide totals regenerated from exports. Added linked November 30 profiles based on frozen November 29 inputs, with full members and reproducible packs. Those profile denominators remain 149 and 144.

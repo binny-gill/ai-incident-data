@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.51",
-  "released": "2026-11-30",
+  "version": "1.52",
+  "released": "2026-12-01",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.51, 2026-11-30. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.52, 2026-12-01. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -3197,6 +3197,28 @@
       "primary_source_url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
       "source_scope": "Full 2,583-character company disclosure read with fetch_page. read_page returned cache miss; successful direct text retained. Company confirmation supports finding status, but repository history, credential values, forensic report, affected prompts and raw access logs were not inspected. No sensitive credential or customer text is reproduced.",
       "reviewed_at": "2026-11-23"
+    },
+    {
+      "id": "DA-2026-11-24-swiss-ai-agent-intrusion-disclosure",
+      "title": "Swiss cyber agency confirms AI-assisted intrusions; one disclosure covering several cases",
+      "event_date": "2026-11-24",
+      "date_precision": "day",
+      "date_basis": "Official disclosure date; individual attack dates unspecified.",
+      "organization": "Swiss Federal Office for Cybersecurity (BACS/NCSC)",
+      "context": "Multiple Swiss organizations; victims unnamed",
+      "system": "AI agents; specific models and per-case tools not disclosed",
+      "sector": "other",
+      "category": "harmful conduct",
+      "evidence_status": "finding",
+      "what_happened": "BACS confirmed AI-assisted attacks exploiting weak credentials and known vulnerabilities. Its November 24 notice described successful compromises across at least two sectors. A November 26 agency statement reported by Reuters counted five attacks, four successful, with three critical-infrastructure operators targeted.",
+      "impact": "Compromised systems in a disclosed cluster. One Register record represents the disclosure, not one victim or five independently documented incidents. Victim identities, individual timelines and detailed consequences remain unspecified.",
+      "response": "BACS recommends reducing internet exposure, patching, stronger authentication, least privilege and monitoring. No separate victim or model-provider response was recovered.",
+      "response_status": "Official defensive guidance",
+      "response_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "prevention_control": "Restrict access and privileges, repair exposed vulnerabilities and retain detection evidence. Reproducibility alone does not prevent malicious use; effectiveness of these controls was not tested here.",
+      "primary_source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "source_scope": "Full official advisory and complete Reuters report read December 1. Later count source: https://malaysia.news.yahoo.com/ai-agents-used-five-cyber-122502362.html. The two dated statements are preserved without assuming why their success descriptions differ.",
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "DA-2026-11-26-irregular-tripwire-bypass-study",
