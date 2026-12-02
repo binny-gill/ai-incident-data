@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-02
+
+Tracker2.59/153 adds Amarsingh (January2025 event, February2026 ruling). Register1.53/147 adds a controlled collusion study with borrowed-baseline limits. Refreshed field guides; added frozen response-pointer audit and payload-review guidance. Historical releases preserved. Tracker2.58 is the intermediate addition snapshot;2.59 repairs the dead Lingle source with a Justia court copy.
+
 ## 2026-12-01
 
 Tracker2.57:152 records (+1 Ricketts; AI suspected by legal publisher). Register1.52:146 records (+1 Swiss agency disclosure covering several attacks). Primary findings, editorial inference, dates and later count retained separately. Current guides regenerated. Added frozen November29–30 field comparison reference; historical profiles unchanged.
