@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-03
+
+Tracker2.60/154 adds Fletcher judicial finding; Register1.54/148 adds Forever first-person report. No prior records changed. Current field guides and reproducible comparison/action-review links updated.
+
 ## 2026-12-02
 
 Tracker2.59/153 adds Amarsingh (January2025 event, February2026 ruling). Register1.53/147 adds a controlled collusion study with borrowed-baseline limits. Refreshed field guides; added frozen response-pointer audit and payload-review guidance. Historical releases preserved. Tracker2.58 is the intermediate addition snapshot;2.59 repairs the dead Lingle source with a Justia court copy.

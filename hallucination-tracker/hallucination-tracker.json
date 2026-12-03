@@ -1,11 +1,11 @@
 {
   "title": "The Hallucination Tracker",
-  "version": "2.59",
-  "released": "2026-12-02",
+  "version": "2.60",
+  "released": "2026-12-03",
   "url": "https://www.hallucination-free.org/tracker/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Hallucination-Free",
-  "citation": "Hallucination-Free. The Hallucination Tracker, version 2.59, 2026-12-02. https://www.hallucination-free.org/tracker/",
+  "citation": "Hallucination-Free. The Hallucination Tracker, version 2.60, 2026-12-03. https://www.hallucination-free.org/tracker/",
   "scope": "Selected records distinguish documented incidents, controlled studies, evaluations with external actions, labelled lawsuit allegations and first-person reports. Not exhaustive, representative, a prevalence estimate or a trend measure. Related episodes can contain distinct failure descriptions across the companion datasets; cross-links identify known overlap. Source limits and AI-attribution qualifications remain part of each record. Prevention fields are editorial analysis, not measured fixes. CC BY covers original summaries and compilation, not linked sources. Scope: hallucinations and false factual claims; other reliability failures are in the companion Register.",
   "records": [
     {
@@ -382,6 +382,31 @@
       "failure_type": "false claim",
       "ai_involvement": "admitted",
       "ai_involvement_basis": "The primary researcher describes using named Claude agents for the campaign and attributes the false assertions to them. Full raw messages and tool logs were not independently inspected."
+    },
+    {
+      "id": "HF-2025-fletcher-experian-quotations",
+      "legacy_id": "",
+      "title": "Fletcher appeal: court finds fabricated quotations in an AI-drafted reply brief",
+      "event_date": "2025",
+      "date_precision": "year",
+      "date_basis": "The February 18, 2026 order places the offending reply brief before its December 18, 2025 show-cause order and describes a three-month interval. Exact filing date not independently established.",
+      "organization": "U.S. Court of Appeals for the Fifth Circuit",
+      "context": "Fletcher v. Experian Information Solutions, No. 25-20086",
+      "system": "Generative AI; exact generating tool not established",
+      "what_happened": "The court identified 16 fabricated quotations and five further serious misrepresentations of law or fact in a reply brief. It found that counsel used generative AI to draft a substantial portion, if not all, of the brief without verifying accuracy.",
+      "impact": "The February 18, 2026 order imposed $2,500 payable to the court within 30 days. Later payment was not verified. This sanction is separate from the underlying district-court sanctions award that the appellate court had vacated.",
+      "response": "Counsel initially attributed errors to public case sources and paraphrased summaries, then admitted limited AI use for organization and paragraph structure. The court rejected that limited explanation and found inadequate verification and lack of candor. No separate provider response recovered.",
+      "response_status": "Counsel response assessed in court order",
+      "response_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-25-20086/pdf/USCOURTS-ca5-25-20086-1.pdf",
+      "prevention_analysis": "Check the actual quoted passage and attributed proposition in the authority, as well as record facts. A real case and plausible citation do not verify the quotation; retain the comparison before filing.",
+      "primary_source_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-25-20086/pdf/USCOURTS-ca5-25-20086-1.pdf",
+      "source_scope": "Complete official 15-page order retrieved December 3; sanctions findings, counsel responses and conclusion read. Underlying brief, later payment and independent model traces not inspected.",
+      "reviewed_at": "2026-12-03",
+      "sector": "legal",
+      "record_type": "documented incident",
+      "failure_type": "hallucination",
+      "ai_involvement": "confirmed",
+      "ai_involvement_basis": "The court expressly found substantial generative-AI drafting without accuracy checks; counsel admitted a narrower use that the court rejected. Exact product provenance not established."
     },
     {
       "id": "HF-2025-sandoval-aarons-chatgpt-witnesses",

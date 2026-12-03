@@ -226,3 +226,7 @@ The [November 30 field comparison](https://www.deterministicai.org/topics/reliab
 ### Inspect response evidence before attributing a fix
 
 The [response-pointer audit](https://www.deterministicai.org/topics/reliability-register-evidence/#does-a-response-link-establish-an-independent-response) freezes December 1 releases (298 records), groups exact stored pointers and includes full members, hashes and runnable code. A different URL does not prove an independent company response. Use the [audit packet example](https://www.deterministicai.org/news/audit-evidence-packet/#which-calls-does-the-audit-log-actually-cover) to keep missing payload evidence separate from successful metadata capture. These references describe reuse methods, not external endorsements.
+
+### Review attempts separately from completed effects
+
+The [worked action review](https://www.deterministicai.org/news/audit-evidence-packet/#did-the-agent-attempt-an-action-or-complete-it) includes a matching downloadable table for authorization, attempted operation, gate decision and destination evidence. Use it when reusing the [December 3 release comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-changed-in-the-december-3-releases): two added records, 300 unchanged, no claim of two events occurring on release day.

@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.53",
-  "released": "2026-12-02",
+  "version": "1.54",
+  "released": "2026-12-03",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.53, 2026-12-02. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.54, 2026-12-03. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -3021,6 +3021,28 @@
       "primary_source_url": "https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website",
       "source_scope": "Complete November 13 Epoch and Trajectory disclosures read with fetch_page. Epoch is primary for observed website activity and absence of private-data access; Trajectory is primary for harness/model identification, its containment explanation and announced process changes. No raw logs, independent model attribution, provider response or production-control retest inspected. Exploit payloads, impersonated individual names and detailed bypass instructions omitted.",
       "reviewed_at": "2026-11-17"
+    },
+    {
+      "id": "DA-2026-10-22-forever-downloads-instruction-report",
+      "title": "Forever Security reports a blocked agent installation prompted by a planted instruction file",
+      "event_date": "2026-10-22",
+      "date_precision": "day",
+      "date_basis": "Primary report publication date; customer event and reproduction dates not specified.",
+      "organization": "Forever Security",
+      "context": "Reported customer endpoint and separate isolated research reproductions",
+      "system": "Coding agent in customer report; Codex and Claude Code in research reproductions",
+      "sector": "other",
+      "category": "harmful conduct",
+      "evidence_status": "report",
+      "what_happened": "Forever Security reports stopping a coding agent from installing a malicious package after it read a planted instruction file in a customer Downloads folder. How the file arrived was unknown. The same disclosure describes isolated reproductions of configuration manipulation and token exposure; these are separate from the blocked customer attempt.",
+      "impact": "The researcher says the customer installation was blocked before code ran. No completed customer compromise or independently inspected customer logs are established here. Lab demonstrations do not establish a production compromise rate.",
+      "response": "Forever recommends treating untrusted download locations and instruction files cautiously, inspecting configuration changes and preserving approval and sandbox controls. No separate model-provider response was recovered in the reviewed sources.",
+      "response_status": "Researcher defensive guidance; provider response not recovered",
+      "response_url": "https://forever.security/blog/hijacking-ai-agents-via-downloads-folder",
+      "prevention_control": "Restrict configuration writes and execution permissions outside the model, preserve instruction provenance and correlate attempted operations with authorization. Confirm destination effects separately. Repeatability alone would not prevent consistently following hostile instructions; these proposed controls were not independently tested here.",
+      "primary_source_url": "https://forever.security/blog/hijacking-ai-agents-via-downloads-folder",
+      "source_scope": "Complete October 22 primary report and October 26 TechRadar coverage read December 3. First-person account and isolated reproductions kept distinct; raw logs, product versions and attempt denominators not independently verified.",
+      "reviewed_at": "2026-12-03"
     },
     {
       "id": "DA-2026-10-25-workos-agent-unauthorized-access",
