@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-04
+
+Tracker2.61/155 and Register1.55/150: three additions, including two METR companion records. All302 earlier records unchanged. Added grouping and log-evidence worksheet references; citation versions and field guides updated.
+
 ## 2026-12-03
 
 Tracker2.60/154 adds Fletcher judicial finding; Register1.54/148 adds Forever first-person report. No prior records changed. Current field guides and reproducible comparison/action-review links updated.

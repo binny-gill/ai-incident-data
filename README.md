@@ -230,3 +230,7 @@ The [response-pointer audit](https://www.deterministicai.org/topics/reliability-
 ### Review attempts separately from completed effects
 
 The [worked action review](https://www.deterministicai.org/news/audit-evidence-packet/#did-the-agent-attempt-an-action-or-complete-it) includes a matching downloadable table for authorization, attempted operation, gate decision and destination evidence. Use it when reusing the [December 3 release comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-changed-in-the-december-3-releases): two added records, 300 unchanged, no claim of two events occurring on release day.
+
+### Keep companion records and log evidence separate
+
+The [December4 addition groups](https://www.deterministicai.org/topics/reliability-register-evidence/#why-do-three-new-records-describe-two-investigations) map three added records to two investigations. Reuse the member CSV rather than summing the collections as independent incidents. The [log-evidence worksheet](https://www.deterministicai.org/topics/how-to-test-determinism/#which-log-can-check-the-agents-account) records custody, correlation and missing payload evidence; it includes blank and explicitly untested teaching versions.
