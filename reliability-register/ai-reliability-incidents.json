@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.55",
-  "released": "2026-12-04",
+  "version": "1.56",
+  "released": "2026-12-05",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.55, 2026-12-04. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.56, 2026-12-05. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -3307,6 +3307,28 @@
       "primary_source_url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
       "source_scope": "Full official advisory and complete Reuters report read December 1. Later count source: https://malaysia.news.yahoo.com/ai-agents-used-five-cyber-122502362.html. The two dated statements are preserved without assuming why their success descriptions differ.",
       "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "DA-2026-11-26-dwp-ai-enabled-cyberattack",
+      "title": "DWP attributes service-disrupting cyberattack to AI tools",
+      "event_date": "2026-11-26",
+      "date_precision": "day",
+      "date_basis": "Detection and precautionary service shutdown date in DWP statement; not established as first intrusion date. First notice November27, updated December4.",
+      "organization": "UK Department for Work and Pensions",
+      "context": "Government online benefit and pension services",
+      "system": "Unspecified AI tools used by attackers; model and autonomy unknown",
+      "sector": "government",
+      "category": "harmful conduct",
+      "evidence_status": "finding",
+      "what_happened": "DWP says its joint investigation with UK cyber authorities identified an AI-enabled deliberate attack and access to backend digital credentials. It took affected online services offline after detecting suspicious activity.",
+      "impact": "Online services were disrupted. DWP reports no evidence of customer-data or password access to date, with the investigation ongoing. Regular benefit and pension payments continued; a unique affected-user count is not established.",
+      "response": "The December4 statement describes restored State Pension and Child Maintenance platforms and Pension Credit applications, following Universal Credit restoration. Recovery remains phased, with possible intermittent access. DWP reports additional controls and no further activity evidenced by its response; this is not proof of complete recovery.",
+      "response_status": "Affected department investigation and phased restoration statement",
+      "response_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "prevention_control": "Restrict credential reach, retain independent access logs and test service recovery alongside payment continuity. Determinism alone would not prevent credential compromise. Proposed controls are not an audit of DWP implementation.",
+      "primary_source_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "source_scope": "Full official statement read December5; page history identifies December4 update. No technical traces, named AI tool, autonomous behavior or model-provider response established. This records AI-enabled harmful activity, not a demonstrated model alignment failure.",
+      "reviewed_at": "2026-12-05"
     },
     {
       "id": "DA-2026-11-26-irregular-tripwire-bypass-study",

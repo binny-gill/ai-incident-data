@@ -6,10 +6,14 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.56 / 2026-11-30 | 151 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.51 / 2026-11-30 | 145 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.62 / 2026-12-05 | 156 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.56 / 2026-12-05 | 151 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Current calendar review
+
+The [December 5 calendar audit](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#which-records-are-candidates-for-a-recent-period-review) provides 307 complete date-membership rows and frozen inputs. Its 90-day filter selects metadata candidates, not verified recent events. Preserve the date basis and evidence scope.
 
 ## Preserve incomplete dates in a timeline
 

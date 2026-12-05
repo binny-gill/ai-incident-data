@@ -219,3 +219,7 @@ Register v1.18: 105 records (+2 controlled studies). Added Gram simulated concea
 
 - Register v1.28: 118 records, adding two separately dated file-loss reports; no company finding or verified fix inferred. Tracker remains v2.36/129.
 - Added the six-pair companion-reference inventory and matching join-review links; frozen inputs are November2 releases, not the new Register release.
+
+
+## 2026-12-05
+Tracker 2.62: 156 records; Register 1.56: 151. Added Parnell judicial-suspicion record and DWP official AI-enabled attack finding. Corrected stale overview table and linked frozen 307-record calendar selection audit.
