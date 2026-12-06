@@ -223,3 +223,6 @@ Register v1.18: 105 records (+2 controlled studies). Added Gram simulated concea
 
 ## 2026-12-05
 Tracker 2.62: 156 records; Register 1.56: 151. Added Parnell judicial-suspicion record and DWP official AI-enabled attack finding. Corrected stale overview table and linked frozen 307-record calendar selection audit.
+
+## 2026-12-06
+Tracker2.63:158 records, added Barton and Kavanagh with qualified AI attribution. Register1.57:151 records, WorkOS source review and reported testing programme; no new incident. Calendar calculator revision2 pins the earlier307-record inputs and retains original results.
