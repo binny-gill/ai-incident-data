@@ -6,10 +6,14 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.63 / 2026-12-06 | 158 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.57 / 2026-12-06 | 151 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.64 / 2026-12-07 | 159 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.58 / 2026-12-07 | 153 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Reading scope is part of a citation
+
+The [December 7 source-review audit](https://www.deterministicai.org/topics/reliability-register-evidence/#what-did-the-december-7-source-review-actually-cover) records ten actual source accesses: five full reports/opinions, three abstracts, one overview and one opening post. Reuse its [offline pack](https://www.deterministicai.org/analysis/2026-12-07/source-review.zip) with pinned inputs and per-source limits. Its 309-record baseline predates current additions; the ten selected records are not representative. A source-review date does not establish a tested control or later case outcome.
 
 ## Current calendar review
 

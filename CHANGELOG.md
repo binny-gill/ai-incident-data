@@ -226,3 +226,7 @@ Tracker 2.62: 156 records; Register 1.56: 151. Added Parnell judicial-suspicion 
 
 ## 2026-12-06
 Tracker2.63:158 records, added Barton and Kavanagh with qualified AI attribution. Register1.57:151 records, WorkOS source review and reported testing programme; no new incident. Calendar calculator revision2 pins the earlier307-record inputs and retains original results.
+
+
+## 2026-12-07
+Tracker 2.64:159 records (+1 Horizon false documentation). Register 1.58:153 (+2 Horizon test-feedback evaluation and Goodhart study). Horizon companion records describe one evaluation. Ten oldest-date sources re-opened with reading limits. Added source-scope receipts, pinned 309-record baseline calculator and blank/filled review supplement; core Checklist remains1.3.
