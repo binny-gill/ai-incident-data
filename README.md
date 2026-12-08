@@ -7,9 +7,13 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
 | Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.64 / 2026-12-07 | 159 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.58 / 2026-12-07 | 153 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.59 / 2026-12-08 | 156 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Check rejected outputs before reusing a result
+
+The [December8 release comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-changed-in-the-december-8-collection) retains312 unchanged prior rows and three additions with separate evidence labels. The [Checklist rejection review](https://www.deterministicai.org/checklist/#how-do-you-check-that-rejection-prevents-output) checks whether an invalid export leaves any files behind; it does not verify source truth or guarantee transactional writes.
 
 ## Reading scope is part of a citation
 

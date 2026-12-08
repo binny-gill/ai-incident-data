@@ -230,3 +230,6 @@ Tracker2.63:158 records, added Barton and Kavanagh with qualified AI attribution
 
 ## 2026-12-07
 Tracker 2.64:159 records (+1 Horizon false documentation). Register 1.58:153 (+2 Horizon test-feedback evaluation and Goodhart study). Horizon companion records describe one evaluation. Ten oldest-date sources re-opened with reading limits. Added source-scope receipts, pinned 309-record baseline calculator and blank/filled review supplement; core Checklist remains1.3.
+
+## 2026-12-08
+Register1.59 adds ReLeak study, DoorDash finding and SOCRadar investigative report;156 records. Tracker remains2.64/159. Added contextual release-comparison and output-rejection guidance.
