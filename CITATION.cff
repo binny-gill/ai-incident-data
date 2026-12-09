@@ -15,7 +15,7 @@ references:
   title: The Hallucination Tracker
   authors:
   - name: Hallucination-Free
-  version: '2.66'
+  version: '2.67'
   date-released: '2026-12-09'
   url: https://www.hallucination-free.org/tracker/
 - type: dataset
