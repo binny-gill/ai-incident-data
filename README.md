@@ -6,10 +6,14 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.64 / 2026-12-07 | 159 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.59 / 2026-12-08 | 156 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.66 / 2026-12-09 | 160 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.60 / 2026-12-09 | 157 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Keep a release comparison within its evidence scope
+
+The [December 9 comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-do-the-december-9-additions-establish) retains all315 prior IDs, repairs one source link and its review provenance, and adds two differently qualified records. It measures release membership, not event frequency. Use the [blank claim review](https://www.deterministicai.org/analysis/2026-12-09/claim-review-blank.csv) to record the conclusion, evidence and unresolved checks before reusing a result.
 
 ## Check rejected outputs before reusing a result
 

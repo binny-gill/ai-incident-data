@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.59",
-  "released": "2026-12-08",
+  "version": "1.60",
+  "released": "2026-12-09",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.59, 2026-12-08. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.60, 2026-12-09. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -3461,6 +3461,28 @@
       "primary_source_url": "https://horizon-labs.ai/",
       "source_scope": "Official project report including the December 3 bad-practices addition and full independent audit read. No raw experiment archive or remediation rerun inspected. Audit: https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
       "reviewed_at": "2026-12-07"
+    },
+    {
+      "id": "DA-2026-12-08-clickfix-opencode-campaign",
+      "title": "Microsoft reports ClickFix campaign misusing an unattended coding agent",
+      "event_date": "2026-12-08",
+      "date_precision": "day",
+      "date_basis": "Public disclosure date; campaign onset and exact observation dates not given.",
+      "organization": "Unidentified attackers; investigation by Microsoft Threat Intelligence",
+      "context": "Crypto-themed malware campaign on Windows devices",
+      "system": "OpenCode harness with attacker-controlled prompts and permissive configuration",
+      "sector": "consumer",
+      "category": "harmful conduct",
+      "evidence_status": "finding",
+      "what_happened": "Microsoft identified a campaign combining a malicious browser extension with an unattended OpenCode task runner. Analyzed tasking instructs local collection and upload; configuration and prompts claim prior authorization.",
+      "impact": "No victim count or verified completed agent upload is provided. A separate wallet-collection prompt existed but was not observed in this campaign. Extension capabilities and agent instructions must not be counted as independently verified thefts.",
+      "response": "Microsoft supplies containment and investigation guidance, including removal of all persistence components. No OpenCode response or independently validated detection coverage was established.",
+      "response_status": "Investigator guidance; harness-provider response not established",
+      "response_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "prevention_control": "Enforce trusted authorization and restrict unattended execution and outbound access outside the model. Verify destination effects; a completion marker alone is insufficient. Repeatability cannot make malicious instructions safe.",
+      "primary_source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "source_scope": "Full primary report read December9 through fetch_page and read_page. No malware executed, raw victim telemetry inspected or mitigation independently tested.",
+      "reviewed_at": "2026-12-09"
     }
   ],
   "record_merges": [

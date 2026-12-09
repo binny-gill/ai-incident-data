@@ -233,3 +233,6 @@ Tracker 2.64:159 records (+1 Horizon false documentation). Register 1.58:153 (+2
 
 ## 2026-12-08
 Register1.59 adds ReLeak study, DoorDash finding and SOCRadar investigative report;156 records. Tracker remains2.64/159. Added contextual release-comparison and output-rejection guidance.
+
+## 2026-12-09
+Tracker2.66/160 adds Veterans v Williams with judicially suspected AI involvement. Register1.60/157 adds Microsoft ClickFix/OpenCode finding with observed-versus-instructed action limits. 314 previous rows unchanged; one Flycatcher source-link and review-provenance repair. Added frozen comparison and contextual claim-review guidance.
