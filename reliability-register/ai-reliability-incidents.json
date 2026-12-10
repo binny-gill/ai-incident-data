@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.60",
-  "released": "2026-12-09",
+  "version": "1.61",
+  "released": "2026-12-10",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.60, 2026-12-09. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.61, 2026-12-10. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -1919,8 +1919,8 @@
       "response_url": "",
       "prevention_control": "Audit full conversations with balanced persona conditions, record refusals separately and validate stance labels with independent review. Test topic and classifier sensitivity before using simulated agents as proxies for people. Reproducible simulation does not establish representative human behavior.",
       "primary_source_url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0355458",
-      "source_scope": "PLOS article read with fetch_page through methods, results and discussion; returned text truncated before the complete ending. Publication is August 18. Bias is the authors’ operational persona-drift construct; no demand to reproduce unsafe political content is endorsed. November 16, 2026 recheck: Abstract, methods, results and discussion reread; source extraction truncates. The authors define bias as unsolicited persona drift under an echo-chamber assumption. No new deployment or political-truth claim.",
-      "reviewed_at": "2026-11-16"
+      "source_scope": "PLOS article read with fetch_page through methods, results and discussion; returned text truncated before the complete ending. Publication is August 18. Bias is the authors’ operational persona-drift construct; no demand to reproduce unsafe political content is endorsed. November 16, 2026 recheck: Abstract, methods, results and discussion reread; source extraction truncates. The authors define bias as unsolicited persona drift under an echo-chamber assumption. No new deployment or political-truth claim. December10: primary PLOS methods, results and discussion reread; extraction incomplete at ending. Existing study setup and qualifications retained; experiments not independently rerun.",
+      "reviewed_at": "2026-12-10"
     },
     {
       "id": "DA-2026-08-20-astra-undisclosed-withholding",

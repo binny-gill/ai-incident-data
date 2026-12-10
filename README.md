@@ -6,10 +6,14 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.67 / 2026-12-09 | 160 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.60 / 2026-12-09 | 157 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.68 / 2026-12-10 | 161 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.61 / 2026-12-10 | 157 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Distinguish citation corrections from incident additions
+
+The [December10 field comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#what-can-change-without-adding-an-incident) distinguishes a citation-only correction, one historical addition and a review-only update. Its frozen inputs and worksheet keep release activity separate from event frequency.
 
 ## Keep a release comparison within its evidence scope
 

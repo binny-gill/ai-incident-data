@@ -238,3 +238,6 @@ Register1.59 adds ReLeak study, DoorDash finding and SOCRadar investigative repo
 Tracker2.66/160 adds Veterans v Williams with judicially suspected AI involvement. Register1.60/157 adds Microsoft ClickFix/OpenCode finding with observed-versus-instructed action limits. 314 previous rows unchanged; one Flycatcher source-link and review-provenance repair. Added frozen comparison and contextual claim-review guidance.
 
 December9 correction: Tracker2.67 fixes the citation version string in2.66. All160 incident rows unchanged; frozen December9 comparison remains pinned to2.66 and is not rewritten.
+
+## 2026-12-10
+Tracker2.68 adds Biglow v Dell with suspected AI involvement and no sanctions;161 records. Register1.61 refreshes review scope for the existing political-drift study;157 records. Added frozen field comparison and release-review worksheets. Citation consistency enforced before export.
