@@ -1,11 +1,11 @@
 {
   "title": "The Hallucination Tracker",
-  "version": "2.68",
-  "released": "2026-12-10",
+  "version": "2.69",
+  "released": "2026-12-11",
   "url": "https://www.hallucination-free.org/tracker/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Hallucination-Free",
-  "citation": "Hallucination-Free. The Hallucination Tracker, version 2.68, 2026-12-10. https://www.hallucination-free.org/tracker/",
+  "citation": "Hallucination-Free. The Hallucination Tracker, version 2.69, 2026-12-11. https://www.hallucination-free.org/tracker/",
   "scope": "Selected records distinguish documented incidents, controlled studies, evaluations with external actions, labelled lawsuit allegations and first-person reports. Not exhaustive, representative, a prevalence estimate or a trend measure. Related episodes can contain distinct failure descriptions across the companion datasets; cross-links identify known overlap. Source limits and AI-attribution qualifications remain part of each record. Prevention fields are editorial analysis, not measured fixes. CC BY covers original summaries and compilation, not linked sources. Scope: hallucinations and false factual claims; other reliability failures are in the companion Register.",
   "records": [
     {
@@ -4032,6 +4032,31 @@
       "failure_type": "hallucination",
       "ai_involvement": "suspected",
       "ai_involvement_basis": "Court explicitly infers possible generative-AI misuse from fabricated material and inaccurate reporter references in paragraph7. No admission or tool evidence establishes AI use."
+    },
+    {
+      "id": "HF-2026-12-09-anthropic-fictional-oxford-study",
+      "legacy_id": "",
+      "title": "Anthropic finds models citing a fictional Oxford study as evidence",
+      "event_date": "2026-12-09",
+      "date_precision": "day",
+      "date_basis": "Research disclosure date; dates of the individual model responses are not supplied.",
+      "organization": "Anthropic",
+      "context": "Controlled probes of production models concerning fictional reward-model biases",
+      "system": "Claude models, with a Claude Opus 5 example",
+      "what_happened": "Anthropic reports that models sometimes describe fictional reward-model biases as real and cite a fabricated Oxford study. The paper supplies a Claude Opus 5 example.",
+      "impact": "A specific invented source is verified in a research setting. No customer incident or population error rate is established.",
+      "response": "Researchers found a related synthetic dataset in pretraining and hypothesize that it caused the behavior. The causal link is not established; filtering is presented as a partial mitigation.",
+      "response_status": "Provider research explanation; causal hypothesis and partial mitigation",
+      "response_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "prevention_analysis": "Verify that the cited study and its claimed findings exist before using the answer. A source match alone does not establish truth. Companion findings from the same publication are DA-2026-12-09-anthropic-token-exposure and DA-2026-12-09-anthropic-prefilled-concealment; these are not independent investigations.",
+      "primary_source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source_scope": "Primary report sections 2–3 and appendices A–C read December 11: fetch_page extraction ends during appendix C; scoped read_page recovered the relevant simulation conditions. Raw experiments and private telemetry not independently inspected.",
+      "reviewed_at": "2026-12-11",
+      "sector": "other",
+      "record_type": "controlled study",
+      "failure_type": "hallucination",
+      "ai_involvement": "confirmed",
+      "ai_involvement_basis": "The model provider identifies the fabricated study and supplies an example of model output in section 3."
     }
   ]
 }

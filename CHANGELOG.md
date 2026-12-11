@@ -241,3 +241,6 @@ December9 correction: Tracker2.67 fixes the citation version string in2.66. All1
 
 ## 2026-12-10
 Tracker2.68 adds Biglow v Dell with suspected AI involvement and no sanctions;161 records. Register1.61 refreshes review scope for the existing political-drift study;157 records. Added frozen field comparison and release-review worksheets. Citation consistency enforced before export.
+
+## 2026-12-11
+Tracker2.69 adds one controlled fictional-study finding (162 records). Register1.62 adds two company findings and a separate simulated-concealment study (160 records). Shared report memberships, early2026 event precision and untested mitigation claims retained. Published reproducible member comparison and blank/worked action review.
