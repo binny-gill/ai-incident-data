@@ -244,3 +244,6 @@ Tracker2.68 adds Biglow v Dell with suspected AI involvement and no sanctions;16
 
 ## 2026-12-11
 Tracker2.69 adds one controlled fictional-study finding (162 records). Register1.62 adds two company findings and a separate simulated-concealment study (160 records). Shared report memberships, early2026 event precision and untested mitigation claims retained. Published reproducible member comparison and blank/worked action review.
+
+## 2026-12-12
+Tracker2.70 retains162 records; ECHR source scope and review date refreshed. Register1.63 adds one controlled backdoor study,161 records. Field-level release comparison distinguishes maintenance from additions; task-first navigation brings downloads and records before historical notes.

@@ -6,10 +6,14 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.69 / 2026-12-11 | 162 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.62 / 2026-12-11 | 160 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.70 / 2026-12-12 | 162 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.63 / 2026-12-12 | 161 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+## Separate source reviews from added incidents
+
+The [December12 field comparison](https://www.hallucination-free.org/topics/what-tracker-counts-can-tell-you/#did-a-source-recheck-add-an-incident) preserves all before/after values for one source-review update and the complete added controlled-study record. A review date does not move an event date or establish a later outcome. The runnable pack pins both releases; collection growth is not a failure-rate estimate.
 
 ## Read shared sources before adding incident totals
 
