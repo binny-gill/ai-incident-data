@@ -1,5 +1,8 @@
 # Dataset documentation changelog
 
+## 2026-12-13
+Register1.64 adds one CAS campaign report;162 records. AI assistance inferred by CrowdStrike; Apereo patch chronology retained. Tracker2.70 unchanged at162. Added contextual campaign-count analysis reference.
+
 ## 2026-12-04
 
 Tracker2.61/155 and Register1.55/150: three additions, including two METR companion records. All302 earlier records unchanged. Added grouping and log-evidence worksheet references; citation versions and field guides updated.

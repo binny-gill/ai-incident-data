@@ -7,9 +7,11 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
 | Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.70 / 2026-12-12 | 162 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.63 / 2026-12-12 | 161 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.64 / 2026-12-13 | 162 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 These are curated collections, not representative samples or a vendor ranking. Studies, allegations and reports are labelled; an allegation is not a finding. The same underlying event must be checked for overlap before combining datasets. Do not interpret release growth as a trend in AI failures.
+
+The [December13 campaign comparison](https://www.deterministicai.org/topics/reliability-register-evidence/#how-many-records-does-one-campaign-add) preserves the difference between one curated record and three reported intrusions. AI assistance remains investigator inference.
 
 ## Separate source reviews from added incidents
 

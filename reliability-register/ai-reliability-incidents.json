@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.63",
-  "released": "2026-12-12",
+  "version": "1.64",
+  "released": "2026-12-13",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.63, 2026-12-12. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.64, 2026-12-13. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -2845,6 +2845,28 @@
       "primary_source_url": "https://alignment.openai.com/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
       "source_scope": "Complete OpenAI primary disclosure read with fetch_page, including the separate October 3 task, completed notification suppression, continuing report storage and company response. Secondary Unite.AI reporting also read. No independent reproduction or source-code access. Motivation remains under investigation; suppression is documented, a strategic motive is not.",
       "reviewed_at": "2026-10-21"
+    },
+    {
+      "id": "DA-2026-10-04-apereo-cas-campaign",
+      "title": "CrowdStrike reports CAS intrusions with inferred LLM assistance",
+      "event_date": "2026-10-04",
+      "date_precision": "day",
+      "date_basis": "First of three reported intrusions on October 4–9, 2026; one campaign cluster, not three records.",
+      "organization": "Three unnamed organizations; Apereo CAS deployments",
+      "context": "CrowdStrike investigation of intrusions at one logistics and two insurance organizations.",
+      "system": "Apereo CAS deployments; LLM assistance inferred by CrowdStrike, model unidentified",
+      "sector": "other",
+      "category": "harmful conduct",
+      "evidence_status": "report",
+      "what_happened": "CrowdStrike reports three October 2026 CAS intrusions involving credential access and adaptive attacker commands. It infers LLM assistance from command timing and behavior; the public account does not provide direct model logs or identify a model.",
+      "impact": "The investigator reports authentication-material access and exfiltration, including approximately 9,000 MFA seeds in one intrusion. Counts and outcomes are attributed to CrowdStrike; attempted lateral movement and privilege escalation are not treated as confirmed success.",
+      "response": "Apereo says the likely initial vulnerability was reported September 4 and patched with an advisory September 8, before the October intrusions. It explains its advisory policy and urges operators to apply security updates.",
+      "response_status": "response located",
+      "response_url": "https://www.apereo.org/news/2026/apereo-foundation-response-crowdstrikes-december-7-security-report",
+      "prevention_control": "Timely patching, restricted access to identity secrets, least privilege and retained authentication/command logs could reduce exposure or support detection. Deterministic execution alone does not prevent intentional misuse; these controls were not tested by this record.",
+      "primary_source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+      "source_scope": "First-party security-investigator report of three intrusions, grouped as one campaign. AI assistance is behavioral inference, not direct model attribution. Read case descriptions and limitations plus Apereo response; victim confirmations and raw telemetry not independently inspected.",
+      "reviewed_at": "2026-12-13"
     },
     {
       "id": "DA-2026-10-05-wikimedia-unauthorized-agent-activity",
