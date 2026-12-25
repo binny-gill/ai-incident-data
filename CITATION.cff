@@ -7,7 +7,7 @@ authors:
 - name: Deterministic AI
 license: CC-BY-4.0
 url: https://github.com/binny-gill/ai-incident-data
-date-released: '2026-12-13'
+date-released: '2026-12-24'
 abstract: Selected source-linked records with evidence labels; not a representative
   sample or prevalence estimate. Published by Kognitos.
 references:
@@ -15,8 +15,8 @@ references:
   title: The Hallucination Tracker
   authors:
   - name: Hallucination-Free
-  version: '2.70'
-  date-released: '2026-12-12'
+  version: '2.71'
+  date-released: '2026-12-24'
   url: https://www.hallucination-free.org/tracker/
 - type: dataset
   title: AI Reliability Incident Register
