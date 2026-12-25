@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-25
+
+Tracker 2.72: 165 records, adding the Smith v. Pettyjohn court opinion. Register 1.65: 163 records, adding a simulated patient resistance study. The study describes simulations, not patient outcomes. Citation versions updated.
+
 ## 2026-12-24
 
 Tracker 2.71: 164 records (+2 court findings, DeJesse v. MRV Marketing and Phillips v. Los Angeles Film School). Register 1.64 unchanged at 162. Citation versions and field guides updated.

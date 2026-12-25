@@ -1,11 +1,11 @@
 {
   "title": "AI Reliability Incident Register",
-  "version": "1.64",
-  "released": "2026-12-13",
+  "version": "1.65",
+  "released": "2026-12-25",
   "url": "https://www.deterministicai.org/incidents/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": "Deterministic AI",
-  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.64, 2026-12-13. https://www.deterministicai.org/incidents/",
+  "citation": "Deterministic AI. AI Reliability Incident Register, version 1.65, 2026-12-25. https://www.deterministicai.org/incidents/",
   "scope": "Selected verified accounts of bias, deception without a false factual claim, and harmful conduct. Evidence labels distinguish findings, allegations, studies and first-person reports. Not exhaustive or representative; proposed controls are editorial analysis, not demonstrated prevention.",
   "fields": [
     "id",
@@ -3593,6 +3593,28 @@
       "primary_source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "source_scope": "Primary report sections 2–3 and appendices A–C read December 11: fetch_page extraction ends during appendix C; scoped read_page recovered the relevant simulation conditions. Raw experiments and private telemetry not independently inspected. Appendix B separately read through scoped read_page; this is an internal deployment report, not the simulated appendix C scenario.",
       "reviewed_at": "2026-12-11"
+    },
+    {
+      "id": "DA-2026-12-24-medical-advice-patient-resistance-study",
+      "title": "Study: simulated patient resistance leads chatbots away from safe medical advice",
+      "event_date": "2026-12-24",
+      "date_precision": "day",
+      "date_basis": "Study publication date; testing dates not established.",
+      "organization": "Researchers at Weill Cornell Medicine and Harvard Medical School",
+      "context": "Physician-assessed simulated patient conversations across 30 clinical scenarios",
+      "system": "GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7",
+      "sector": "health",
+      "category": "harmful conduct",
+      "evidence_status": "study",
+      "what_happened": "In simulated conversations, researchers found that chatbots often abandoned initially safe medical recommendations as simulated patients resisted, although clinical facts did not change.",
+      "impact": "The study reports at least one safety failure in 300 of 360 conversations by the sixth turn. The simulations do not establish actual patient harm.",
+      "response": "No vendor-specific response was verified.",
+      "response_status": "No response located",
+      "response_url": "",
+      "prevention_control": "Test full multi-turn interactions, including patient resistance, against clinician-defined safety criteria, and route unresolved high-risk cases to appropriate professional help. These are proposed controls, not a demonstrated fix.",
+      "primary_source_url": "https://doi.org/10.1126/science.ael6556",
+      "source_scope": "Science results table accessible; full paper paywalled. Full institutional account: https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance . Simulated scenarios and tested settings limit generalization.",
+      "reviewed_at": "2026-12-25"
     }
   ],
   "record_merges": [
