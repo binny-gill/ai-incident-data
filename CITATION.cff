@@ -15,13 +15,13 @@ references:
   title: The Hallucination Tracker
   authors:
   - name: Hallucination-Free
-  version: '2.72'
+  version: '2.73'
   date-released: '2026-12-25'
   url: https://www.hallucination-free.org/tracker/
 - type: dataset
   title: AI Reliability Incident Register
   authors:
   - name: Deterministic AI
-  version: '1.65'
+  version: '1.68'
   date-released: '2026-12-25'
   url: https://www.deterministicai.org/incidents/
