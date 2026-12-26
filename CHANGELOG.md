@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-26
+
+Tracker 2.74: 187 selected records. Register 1.69: 204 selected records. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
 ## 2026-12-25 — historical backfill
 
 Tracker 2.73: 181 records, covering 2017–2026. Register 1.68: 196 records, covering 2012–2026. These selected collections do not cover every year or incident. Citation metadata and field guides updated to match the site pull requests.
