@@ -1,13 +1,13 @@
-Hallucination Tracker v2.71 — 2026-12-24
-164 selected records: 64 confirmed, 56 admitted and 44 suspected AI involvement.
-137 hallucination records; 27 false claims.
+Hallucination Tracker v2.73 — 2026-12-25
+181 selected records: 74 confirmed, 62 admitted and 45 suspected AI involvement.
+145 hallucination records; 36 false claims.
 Canonical page: https://www.hallucination-free.org/tracker/
 License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Credit Hallucination-Free, link the landing page and license, and identify changes.
 License applies to original summaries and compilation, not linked source documents.
 
-Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.71, 2026-12-24. https://www.hallucination-free.org/tracker/ (add access date).
-For a reproducible copy use hallucination-tracker-v2.71.csv or .json.
+Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.73, 2026-12-25. https://www.hallucination-free.org/tracker/ (add access date).
+For a reproducible copy use hallucination-tracker-v2.73.csv or .json.
 
 FORMATS AND ORDER
 UTF-8 CSV: one row per record; id joins to JSON records.

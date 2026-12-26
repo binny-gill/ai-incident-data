@@ -1,5 +1,17 @@
 # Dataset documentation changelog
 
+## 2026-12-25 — historical backfill
+
+Tracker 2.73: 181 records, covering 2017–2026. Register 1.68: 196 records, covering 2012–2026. These selected collections do not cover every year or incident. Citation metadata and field guides updated to match the site pull requests.
+
+## 2026-12-25
+
+Tracker 2.72: 165 records, adding the Smith v. Pettyjohn court opinion. Register 1.65: 163 records, adding a simulated patient resistance study. The study describes simulations, not patient outcomes. Citation versions updated.
+
+## 2026-12-24
+
+Tracker 2.71: 164 records (+2 court findings, DeJesse v. MRV Marketing and Phillips v. Los Angeles Film School). Register 1.64 unchanged at 162. Citation versions and field guides updated.
+
 ## 2026-12-13
 Register1.64 adds one CAS campaign report;162 records. AI assistance inferred by CrowdStrike; Apereo patch chronology retained. Tracker2.70 unchanged at162. Added contextual campaign-count analysis reference.
 
