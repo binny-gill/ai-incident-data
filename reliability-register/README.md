@@ -1,10 +1,10 @@
 # Dataset field guide
 
 AI Reliability Incident Register — data dictionary and reuse notes
-Version 1.69, 2026-12-26. 204 selected records, with event years from 2012 to 2026. Coverage is not continuous or exhaustive.
+Version 1.70, 2026-12-27. 209 selected records, with event years from 2012 to 2026. Coverage is not continuous or exhaustive.
 Canonical page: https://www.deterministicai.org/incidents/
 License: CC BY 4.0 for original summaries and compilation; linked sources retain their own terms.
-Suggested citation: Deterministic AI. AI Reliability Incident Register, version 1.69, 2026-12-26. https://www.deterministicai.org/incidents/ (add access date).
+Suggested citation: Deterministic AI. AI Reliability Incident Register, version 1.70, 2026-12-27. https://www.deterministicai.org/incidents/ (add access date).
 Fields:
 id: immutable DA- plus event_date at known precision plus kebab-case slug.
 title: descriptive account, explicitly labelled where it is a study or allegation.
