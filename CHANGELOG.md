@@ -1,5 +1,9 @@
 # Dataset documentation changelog
 
+## 2026-12-28
+
+Tracker 2.76: 197 selected records, seven more than 2.75. Register 1.71: 214 selected records, five more than 1.70. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
 ## 2026-12-27
 
 Tracker 2.75: 190 selected records. Register 1.70: 209 selected records. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.

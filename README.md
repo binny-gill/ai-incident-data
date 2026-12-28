@@ -6,8 +6,8 @@ Two vendor-neutral publications maintain these selected, source-linked collectio
 
 | Collection | Scope | Version / release | Records | Reference page |
 |---|---|---|---:|---|
-| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.75 / 2026-12-27 | 190 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
-| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.70 / 2026-12-27 | 209 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
+| Hallucination Tracker | Invented facts, citations and other false factual assertions | 2.76 / 2026-12-28 | 197 | [Search and cite records](https://www.hallucination-free.org/tracker/) |
+| AI Reliability Incident Register | Bias, deception without a false factual assertion, and harmful conduct | 1.71 / 2026-12-28 | 214 | [Search and filter evidence](https://www.deterministicai.org/incidents/) |
 
 The Tracker covers recorded event years 2017–2026; the Register covers 2012–2026. Coverage is not continuous or exhaustive.
 
