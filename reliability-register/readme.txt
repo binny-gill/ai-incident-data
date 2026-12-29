@@ -1,8 +1,8 @@
 AI Reliability Incident Register — data dictionary and reuse notes
-Version 1.71, 2026-12-28. 214 records: 99 studies, 57 findings, 36 reports, 22 allegations; 57 bias, 32 deception, 125 harmful conduct.
+Version 1.72, 2026-12-29. 217 records: 100 studies, 57 findings, 38 reports, 22 allegations; 58 bias, 32 deception, 127 harmful conduct.
 Canonical page: https://www.deterministicai.org/incidents/
 License: CC BY 4.0 for original summaries and compilation; linked sources retain their own terms.
-Suggested citation: Deterministic AI. AI Reliability Incident Register, version 1.71, 2026-12-28. https://www.deterministicai.org/incidents/ (add access date).
+Suggested citation: Deterministic AI. AI Reliability Incident Register, version 1.72, 2026-12-29. https://www.deterministicai.org/incidents/ (add access date).
 Fields:
 id: immutable DA- plus event_date at known precision plus kebab-case slug.
 title: descriptive account, explicitly labelled where it is a study or allegation.
