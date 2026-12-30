@@ -1,14 +1,14 @@
 # Dataset field guide
 
-Hallucination Tracker v2.77 — 2026-12-29
-199 selected records, with event years from 2017 to 2026. Coverage is not continuous or exhaustive.
+Hallucination Tracker v2.78 — 2026-12-30
+201 selected records, with event years from 2017 to 2026. Coverage is not continuous or exhaustive.
 Canonical page: https://www.hallucination-free.org/tracker/
 License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Credit Hallucination-Free, link the landing page and license, and identify changes.
 License applies to original summaries and compilation, not linked source documents.
 
-Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.77, 2026-12-29. https://www.hallucination-free.org/tracker/ (add access date).
-For a reproducible copy use hallucination-tracker-v2.77.csv or .json.
+Suggested citation: Hallucination-Free. The Hallucination Tracker, version 2.78, 2026-12-30. https://www.hallucination-free.org/tracker/ (add access date).
+For a reproducible copy use hallucination-tracker-v2.78.csv or .json.
 
 FORMATS AND ORDER
 UTF-8 CSV: one row per record; id joins to JSON records.
