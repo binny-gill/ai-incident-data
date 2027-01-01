@@ -1,5 +1,45 @@
 # Dataset documentation changelog
 
+## 2027-01-01
+
+Tracker 2.80: 210 selected records, one more than 2.79. Register 1.75: 233 selected records, three more than 1.74. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-31
+
+Tracker 2.79: 209 selected records, eight more than 2.78. Register 1.74: 230 selected records, eleven more than 1.73. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-30
+
+Tracker 2.78: 201 selected records, two more than 2.77. Register 1.73: 219 selected records, two more than 1.72. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-29
+
+Tracker 2.77: 199 selected records, two more than 2.76. Register 1.72: 217 selected records, three more than 1.71. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-28
+
+Tracker 2.76: 197 selected records, seven more than 2.75. Register 1.71: 214 selected records, five more than 1.70. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-27
+
+Tracker 2.75: 190 selected records. Register 1.70: 209 selected records. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-26
+
+Tracker 2.74: 187 selected records. Register 1.69: 204 selected records. Data and citation metadata follow the reference sites' pull requests. These collections are not exhaustive or prevalence estimates.
+
+## 2026-12-25 — historical backfill
+
+Tracker 2.73: 181 records, covering 2017–2026. Register 1.68: 196 records, covering 2012–2026. These selected collections do not cover every year or incident. Citation metadata and field guides updated to match the site pull requests.
+
+## 2026-12-25
+
+Tracker 2.72: 165 records, adding the Smith v. Pettyjohn court opinion. Register 1.65: 163 records, adding a simulated patient resistance study. The study describes simulations, not patient outcomes. Citation versions updated.
+
+## 2026-12-24
+
+Tracker 2.71: 164 records (+2 court findings, DeJesse v. MRV Marketing and Phillips v. Los Angeles Film School). Register 1.64 unchanged at 162. Citation versions and field guides updated.
+
 ## 2026-12-13
 Register1.64 adds one CAS campaign report;162 records. AI assistance inferred by CrowdStrike; Apereo patch chronology retained. Tracker2.70 unchanged at162. Added contextual campaign-count analysis reference.
 
